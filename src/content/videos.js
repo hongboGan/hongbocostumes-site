@@ -1,8 +1,38 @@
 // Curated workshop videos. Embedding only — playback and hosting stay with the
 // original creators on YouTube, which keeps the page fast and the rights clean.
 // Add three per week; keep the list newest-first. Verified against the live
-// watch pages on 2026-11-25.
+// watch pages on 2026-12-02.
 export const VIDEOS = [
+  {
+    id: 'ROZlkW96hFI',
+    title: 'How to Prime your EVA Foam Armor',
+    channel: 'KamuiCosplay',
+    duration: '12:08',
+    views: '925K',
+    added: '2026-12-02',
+    tags: ['primer', 'sealing', 'finishing'],
+    why: 'Six primer options tested side by side on the same foam — the comparison that decides whether our paint survives a shipping season without cracking.',
+  },
+  {
+    id: '-WUi1VhVFdo',
+    title: "The EVA Foam Basics | Beginner's Cosplay Tutorial To Armor And Props",
+    channel: 'CosplayShop',
+    duration: '08:29',
+    views: '639K',
+    added: '2026-12-02',
+    tags: ['EVA foam', 'beginner', 'sealing'],
+    why: 'A clean explanation of foam density, thickness and heat forming for buyers who need to understand what separates a wearable shell from a party piece.',
+  },
+  {
+    id: 'QPDjeT8cOi8',
+    title: 'How To Make Clean Seams for Foam Armor, Tutorial',
+    channel: 'Evil Ted Smith',
+    duration: '15:05',
+    views: '293K',
+    added: '2026-12-02',
+    tags: ['seams', 'cutting', 'gluing'],
+    why: 'Shows the 90-degree bevel, contact-cement and sanding sequence that closes a seam invisibly — our first quality checkpoint on every armor order.',
+  },
   {
     id: 'bsmAzZqaHJw',
     title: 'How to Make Male Foam Cosplay Armor, Tutorial Part 1',
@@ -92,36 +122,6 @@ export const VIDEOS = [
     added: '2026-11-04',
     tags: ['patterning', 'fit', 'sewing'],
     why: 'Patterning from an existing garment, by draping or from a cut-down piece, is how our pattern room reaches a first fit before any fabric is cut.',
-  },
-  {
-    id: 'jXqk5dNkPiA',
-    title: 'How to Cosplay using EVA Foam Basics — Tools and Materials',
-    channel: 'SKS Props',
-    duration: '15:46',
-    views: '404K',
-    added: '2026-10-30',
-    tags: ['EVA foam', 'tools', 'beginner'],
-    why: 'The materials-and-tools primer we hand to new buyers: what foam density, glue and primer actually change the finished piece.',
-  },
-  {
-    id: '3ajOJivJisg',
-    title: 'DIY Knight Armor — Pattern to Finished Plate',
-    channel: 'Lost Wax',
-    duration: '37:17',
-    views: '373K',
-    added: '2026-10-30',
-    tags: ['armor', 'patterning', 'assembly'],
-    why: 'One continuous build from pattern cutting to strapping — closest thing to our own sample-room workflow on film.',
-  },
-  {
-    id: 'E73AEz7t84E',
-    title: 'How to Cut Foam Like a Pro',
-    channel: 'KamuiCosplay',
-    duration: '27:24',
-    views: '349K',
-    added: '2026-10-30',
-    tags: ['cutting', 'bevels', 'technique'],
-    why: 'Straight, bevel and curve cuts explained chapter by chapter; the difference between a clean edge and a repairable one.',
   },
 ];
 
