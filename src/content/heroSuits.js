@@ -13,5 +13,6 @@ export const HERO_SUIT_IDS = [
   'deadpool-cosplay',
   'wolverine-deadpool3',
   'captain-america-muscle',
+  'black-bat-hero-bodysuit-cape',
   'custom-3d-bodysuit',
 ];

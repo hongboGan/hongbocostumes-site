@@ -233,6 +233,20 @@ export const PRODUCTS = [
     blurb: `Long-line captain's coat with double-breasted brass buttons, frog-loop trim and deep buttoned cuffs. Polyester, 553g in size M. S-2XL, in brown, black, green and red.`,
   },
   {
+    id: 'black-bat-hero-bodysuit-cape',
+    cat: 'movie',
+    ali: `1688 - Costume (Black Cowled Hero Suit)`,
+    name: `Black Bat Hero Bodysuit with Cape`,
+    seoTitle: `Black Bat Hero Bodysuit - Wholesale Cowled Costume with Cape`,
+    fullTitle:
+      `Black Bat Hero Bodysuit with Cape - Full-Body Ribbed Suit, Cowl, Gold Utility Belt and Scalloped Cape`,
+    image: '/products/black-bat-hero-bodysuit-cape.jpg',
+    priceFrom: 15.56,
+    priceTo: 15.56,
+    url: '/inquiry',
+    blurb: `Full-body ribbed bodysuit with a bat-eared cowl, scalloped detachable cape and gold utility belt with buckle. Glossy torso panels, segmented leg armour. Wholesale pricing on request.`,
+  },
+  {
     id: 'kpop-stage-outfit-black-gold',
     cat: 'anime',
     ali: "1688 - Costume (K-Pop Stage Outfit)",
