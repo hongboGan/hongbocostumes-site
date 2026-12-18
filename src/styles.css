@@ -1676,3 +1676,23 @@ select.field { appearance: auto; }
   text-decoration: none;
 }
 .vcard__ext:hover { text-decoration: underline; }
+
+.vsec {
+  margin: 0 0 6px;
+  font-size: 1.28rem;
+}
+.vsec__lede {
+  margin: 0 0 22px;
+  max-width: 62ch;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+.vcard__frame--loop {
+  aspect-ratio: 1 / 1;
+}
+.vcard__frame--loop img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}

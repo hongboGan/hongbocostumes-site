@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowUpRight, Play } from 'lucide-react';
-import { VIDEOS, videoThumb, videoUrl } from '../content/videos.js';
+import { REELS, VIDEOS, videoThumb, videoUrl } from '../content/videos.js';
 import { usePageMeta } from '../lib/seo.js';
 
 function Card({ video }) {
@@ -106,6 +106,38 @@ export default function Videos() {
 
       <section className="section">
         <div className="wrap">
+          <h2 className="vsec">In-house product reels</h2>
+          <p className="vsec__lede">
+            Silent four-second loops made from our own product photography. They play on any network — no YouTube
+            needed, no third-party footage.
+          </p>
+          <div className="vgrid">
+            {REELS.map((r) => (
+              <article className="vcard" key={r.id}>
+                <div className="vcard__frame vcard__frame--loop">
+                  <img src={r.src} alt={r.title} loading="lazy" width="480" height="480" />
+                </div>
+                <div className="vcard__body">
+                  <h2>{r.title}</h2>
+                  <p className="vcard__meta">In-house reel · 4s loop</p>
+                  <p className="vcard__why">{r.note}</p>
+                  <a className="vcard__ext" href={`/products/${r.productId}`}>
+                    View product <ArrowUpRight size={13} />
+                  </a>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="wrap">
+          <h2 className="vsec">Craft tutorials, embedded from YouTube</h2>
+          <p className="vsec__lede">
+            Longer technique videos from independent makers. Playback needs YouTube to be reachable from your
+            network; if it is not, each card links out instead.
+          </p>
           <div className="vgrid">
             {VIDEOS.map((v) => (
               <Card key={v.id} video={v} />

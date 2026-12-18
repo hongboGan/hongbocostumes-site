@@ -1,8 +1,38 @@
 // Curated workshop videos. Embedding only — playback and hosting stay with the
 // original creators on YouTube, which keeps the page fast and the rights clean.
-// Add three per week; keep the list newest-first. Verified against the live
-// watch pages on 2026-12-02.
+// Add three per week; keep the list newest-first. Verified against YouTube's
+// official player metadata on 2026-12-16.
 export const VIDEOS = [
+  {
+    id: 'E73AEz7t84E',
+    title: 'How to cut foam like a PRO - Cosplay Tutorial',
+    channel: 'KamuiCosplay',
+    duration: '27:24',
+    views: '358K',
+    added: '2026-12-16',
+    tags: ['cutting', 'bevels', 'blade care'],
+    why: 'Twenty-seven minutes on nothing but blade sharpening, straight cuts, bevels and curves — the single skill that decides whether our foam panels meet at a clean edge.',
+  },
+  {
+    id: '3ajOJivJisg',
+    title: 'DIY Knight Armor Cosplay / How to Make a Foam Knight Armor Costume Using Hot Glue!',
+    channel: 'Lost Wax',
+    duration: '37:16',
+    views: '384K',
+    added: '2026-12-16',
+    tags: ['assembly', 'hot glue', 'strapping'],
+    why: 'A modular foam kit glued, heat-formed, velcro-strapped and painted end to end — exactly how a costume leaves our floor as flat-packed, adjustable parts.',
+  },
+  {
+    id: 'VrDbvfsHx1Q',
+    title: "A Beginner's Guide to Learning to Sew for Cosplay",
+    channel: 'Ginny Di',
+    duration: '09:02',
+    views: '174K',
+    added: '2026-12-16',
+    tags: ['sewing', 'tools', 'beginners'],
+    why: 'Sets out the machine, needles, shears and seam basics behind every stitched garment we quote, so buyers can judge why tailored sizing costs more than a printed suit.',
+  },
   {
     id: 'ROZlkW96hFI',
     title: 'How to Prime your EVA Foam Armor',
@@ -92,36 +122,6 @@ export const VIDEOS = [
     added: '2026-11-11',
     tags: ['painting', 'sealing', 'plastidip'],
     why: 'Shows the heat-seal, Plasti-Dip and base-coat sequence that keeps paint from cracking on flexible foam, the most common complaint after a season of wear.',
-  },
-  {
-    id: 'OXUnVaSAY6c',
-    title: 'Turning Foam into Metal | Painting Tutorial',
-    channel: 'KamuiCosplay',
-    duration: '06:51',
-    views: '807K',
-    added: '2026-11-04',
-    tags: ['painting', 'finishing', 'primer'],
-    why: 'Walks the primer-plus-chrome sequence that decides whether a painted foam piece reads as metal or as plastic, which is the question buyers ask when our finish costs more.',
-  },
-  {
-    id: 'kSppMZAr0Hw',
-    title: '10 Tips and Tricks for EVA Foam!',
-    channel: 'Kinpatsu Cosplay',
-    duration: '05:33',
-    views: '727K',
-    added: '2026-11-04',
-    tags: ['EVA foam', 'gluing', 'technique'],
-    why: 'Ten shop-floor habits around blades, contact cement and heat sealing that explain the seam quality a buyer should expect from a factory build.',
-  },
-  {
-    id: 'FgjKDHxCaDk',
-    title: '3 Easy Ways to Pattern Your Own Clothes',
-    channel: 'Ginny Di',
-    duration: '09:05',
-    views: '326K',
-    added: '2026-11-04',
-    tags: ['patterning', 'fit', 'sewing'],
-    why: 'Patterning from an existing garment, by draping or from a cut-down piece, is how our pattern room reaches a first fit before any fabric is cut.',
   },
 ];
 
