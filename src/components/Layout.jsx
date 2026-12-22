@@ -3,6 +3,7 @@ import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import { Menu, X, Mail, ArrowUpRight } from 'lucide-react';
 import { CATEGORIES, SITE, SOCIALS, WA_DEFAULT } from '../data.js';
 import { FbIcon, IgIcon, WaIcon } from './icons.jsx';
+import { recordLanding } from '../lib/source.js';
 
 const TICKER = [
   'Factory Direct Wholesale',
@@ -263,6 +264,11 @@ export default function Layout() {
   const { pathname } = useLocation();
   const [navOpen, setNavOpen] = useState(false);
   const hideFloat = pathname === '/inquiry' || /^\/products\/[^/]+\/?$/.test(pathname);
+
+  // Capture the session's entry page once, before the visitor can reach the form.
+  useEffect(() => {
+    recordLanding();
+  }, [pathname]);
 
   return (
     <div className="site">

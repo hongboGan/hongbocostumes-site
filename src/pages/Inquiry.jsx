@@ -11,6 +11,7 @@ import {
   waLink,
 } from '../data.js';
 import { track } from '../lib/analytics.js';
+import { getSourceFields } from '../lib/source.js';
 import { usePageMeta } from '../lib/seo.js';
 
 const FORM_URL = 'https://formsubmit.co/ajax/Zoe@hoburn.group';
@@ -57,8 +58,14 @@ export default function Inquiry() {
     e.preventDefault();
     setStatus('sending');
     setErrorMsg('');
+    // Entry page, external referrer and product context travel with the email
+    // so an inquiry can be attributed without guessing from the subject line.
+    const source = getSourceFields(product ? product.id : '');
     const payload = {
       ...form,
+      Referrer: source.Referrer,
+      'Landing Page': source['Landing Page'],
+      Product: source.Product,
       company: form.company || '—',
       whatsapp: form.whatsapp || '—',
       quantity: form.quantity || '—',
