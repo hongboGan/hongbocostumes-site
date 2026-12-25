@@ -2,6 +2,10 @@
 // prerender step so the grid and its schema.org ItemList can never drift apart.
 export const HERO_SUIT_IDS = [
   'red-tactical-bodysuit-cowl-suit',
+  'classic-spiderman-toby-costume',
+  'anti-venom-white-black-costume',
+  'dark-knight-batman-costume',
+  'miles-morales-black-red-costume',
   'spiderman-peter-parker',
   'miles-morales-spiderman',
   'black-spider-hero-bodysuit',
