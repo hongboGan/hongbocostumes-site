@@ -1,8 +1,38 @@
 // Curated workshop videos. Embedding only — playback and hosting stay with the
 // original creators on YouTube, which keeps the page fast and the rights clean.
 // Add three per week; keep the list newest-first. Verified against YouTube's
-// official player metadata on 2026-12-16.
+// official player metadata on 2026-12-30.
 export const VIDEOS = [
+  {
+    id: 'kSppMZAr0Hw',
+    title: '10 Tips and Tricks for EVA Foam!',
+    channel: 'Kinpatsu Cosplay',
+    duration: '5:34',
+    views: '738K',
+    added: '2026-12-30',
+    tags: ['EVA foam', 'cutting', 'heat sealing'],
+    why: 'A compact EVA foam workshop lesson covering clean cuts, gluing, sanding, heat shaping and priming for production-ready armor work.',
+  },
+  {
+    id: 'jXqk5dNkPiA',
+    title: "How to Cosplay using EVA Foam Basics Beginner's Tutorial - Tools and Materials for Armor & Props",
+    channel: 'SKS Props',
+    duration: '15:47',
+    views: '418K',
+    added: '2026-12-30',
+    tags: ['EVA foam', 'tools', 'painting'],
+    why: 'A practical starter guide to foam tools, templating, cutting, shaping, sealing and painting that maps closely to a small-batch armor workflow.',
+  },
+  {
+    id: 'y3beqFen9Pw',
+    title: 'Cosplay Breastplate Tutorial! EVA Foam Armor',
+    channel: 'Kinpatsu Cosplay',
+    duration: '9:54',
+    views: '125K',
+    added: '2026-12-30',
+    tags: ['breastplate', 'patterning', 'assembly'],
+    why: 'A focused breastplate build demonstrates pattern making, foam assembly, surface detail, priming, painting and adjustable strapping.',
+  },
   {
     id: 'E73AEz7t84E',
     title: 'How to cut foam like a PRO - Cosplay Tutorial',
@@ -92,36 +122,6 @@ export const VIDEOS = [
     added: '2026-11-25',
     tags: ['pepakura', 'cutting', 'sealing'],
     why: 'A chaptered start-to-finish helmet build — scaling, bevel cuts, seam filling, sealing and paint — useful when a buyer asks how we hold a shape across a production run.',
-  },
-  {
-    id: 'dN3NHy7Asqc',
-    title: 'How to get started with Foam Armor',
-    channel: 'KamuiCosplay',
-    duration: '08:41',
-    views: '1.3M',
-    added: '2026-11-11',
-    tags: ['EVA foam', 'beginner', 'gluing'],
-    why: 'The beginner walkthrough we would hand a buyer who asks why foam density, contact cement and a heat gun make our armor cost more than a party-shop piece.',
-  },
-  {
-    id: 'pRGM0AG97ZU',
-    title: 'I Made Cosplay Knight Armor - Breastplate and Pauldrons EVA Foam Tutorial',
-    channel: 'Emily Boe',
-    duration: '06:34',
-    views: '253K',
-    added: '2026-11-11',
-    tags: ['armor', 'patterning', 'weathering'],
-    why: 'Duct-tape patterning, contact cement, gesso and a silver-plus-weathering pass in one build — the same finishing order our armor samples go through.',
-  },
-  {
-    id: 'n-aUbgUL_2E',
-    title: 'How to paint EVA Foam - Cosplay Quick Tip Clip | Cosplay Apprentice',
-    channel: 'Cosplay Apprentice',
-    duration: '07:28',
-    views: '112K',
-    added: '2026-11-11',
-    tags: ['painting', 'sealing', 'plastidip'],
-    why: 'Shows the heat-seal, Plasti-Dip and base-coat sequence that keeps paint from cracking on flexible foam, the most common complaint after a season of wear.',
   },
 ];
 
